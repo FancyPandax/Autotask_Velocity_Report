@@ -1,0 +1,9 @@
+Ticket Number,Title,Created,Complete Date,Priority,Status,Resources,Total Hours Worked,First Response Time,First Response Due
+1001,Email outage for finance team,01/02/2026 08:15 AM,01/02/2026 10:30 AM,Priority 1 - Critical,Complete,John Smith (primary)|Jane Doe,2.5,01/02/2026 08:20 AM,01/02/2026 08:30 AM
+1002,VPN access issue,01/03/2026 09:00 AM,01/04/2026 01:00 PM,Priority 2 - High,Complete,Jane Doe (primary)|John Smith,6.0,01/03/2026 09:45 AM,01/03/2026 10:00 AM
+1003,Printer not working in HR,01/05/2026 11:20 AM,01/07/2026 02:15 PM,Priority 3 - Medium,Complete,Chris Taylor (primary),3.5,01/05/2026 01:00 PM,01/05/2026 12:00 PM
+1004,New user onboarding setup,01/06/2026 02:00 PM,01/20/2026 09:00 AM,Priority 4 - Low,Complete,Sarah Lee (primary),5.0,01/06/2026 03:00 PM,01/06/2026 04:00 PM
+1005,Server disk space alert,01/07/2026 07:30 AM,01/08/2026 01:00 PM,Priority 1 - Critical,Complete,John Smith (primary),4.0,01/07/2026 08:45 AM,01/07/2026 08:30 AM
+1006,Software installation request,01/08/2026 10:10 AM,01/10/2026 04:45 PM,Priority 3 - Medium,Complete,Jane Doe (primary),2.0,01/08/2026 11:00 AM,01/08/2026 12:00 PM
+1007,Password reset request,01/09/2026 09:30 AM,01/09/2026 09:45 AM,Priority 2 - High,Complete,Chris Taylor (primary),0.5,01/09/2026 09:35 AM,01/09/2026 10:00 AM
+1008,WiFi connectivity issue,01/10/2026 01:15 PM,01/13/2026 11:00 AM,Priority 3 - Medium,Complete,Sarah Lee (primary)|John Smith,4.2,01/10/2026 03:00 PM,01/10/2026 02:00 PM
